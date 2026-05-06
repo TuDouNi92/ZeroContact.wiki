@@ -68,7 +68,7 @@ example_plate.json
     "durability_loss_modifier":"1"     
 }
 ```
-example_armor.json for accessories.
+example_armor.json for accessories.    对于装饰用armor的示例
 
 ```
 {
@@ -83,7 +83,7 @@ example_armor.json for accessories.
   "animation": ""
 }
 ```
-Another exmaple for practical armor.
+Another exmaple for practical armor.    对于具有保护能力的armor的示例
 ```
 {
   "type":"armor",
