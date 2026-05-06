@@ -1,11 +1,11 @@
 # This is an outdated Tutorial! Wait for new one
-# 📦 ZeroContact DataPack Tutorial
+# 📦 ZeroContact Custom dataPack Tutorial
 
-本指南介绍如何在 `ZeroContact` 模组/框架中编写和使用数据驱动的装备定义。通过配置 JSON 文件，你可以轻松添加游戏中的插板，无需编写 Java 代码。  
+本指南介绍如何在 `ZeroContact` 模组/框架中编写和使用数据驱动的装备定义。通过配置 JSON 文件，你可以轻松向游戏添加护甲，插板，头盔等，无需编写 Java 代码。  
 
-This guide aims to defining ballistic plates in `ZeroContact` using data-driven feature. By configuring JSON files, you can easily add plates without writing any java code.  
+This guide aims to defining ballistic plates in `ZeroContact` using data-driven feature. By configuring JSON files, you can easily add armors, helmets, plates without writing any java code.  
 **声明**：**你得将此包作为MC能识别的数据包/资源包, 教程参见[MinecraftWiki](https://minecraft.wiki/w/Resource_pack)**  
-**Claim**:  **you need to define this as Resourcepacks/datapacks to name and texturing your items, See [MinecraftWiki](https://minecraft.wiki/w/Resource_pack)**.
+**Claim**:  **you need to make this as the format of Minecraft Resourcepacks/datapacks to name and texturing your items, See [MinecraftWiki](https://minecraft.wiki/w/Resource_pack)**.
 
 ## 📁 数据包结构概览/ Overview of the Datapack Structure
 ```
@@ -31,17 +31,18 @@ pack.mcmeta
 example_plate.json
 ```
 {
-    "id":"example_plate",
-    "language_name":"Example plate",
-    "defense":8,
-    "absorb":10,
-    "movement_fix":-0.03,
+    "type":"plate",    //You have two options,"armor" and "plate".  Armor is used to create body armor, uniforms.
+    "id":"example_plate_1",    //The identifier resource location that will be registered into Minecraft registry.
+    "language_name":"Example plate",    //Ignore this, add custom localization in your pack in vanilla Resourcepack way.
+    "defense":8,    //The Vanilla armor defense.
+    "protection_class":22,    //The actual bullet damage this item could handle.
+    "movement_fix":-0.03,    //Movement correction of this item, negitive nubmer means lowering the movement speed.
     "hurt_modifier":
         {
-            "ricochet_multiplier":0.05,
+            "ricochet_multiplier":0.05,    //When system determines the shot is ricocheted, the damage get multiplies by this.
             "penetrate_multiplier":0.7,
             "blunt_multiplier":0.1
         },
-    "durability_loss_modifier":"1"
+    "durability_loss_modifier":"1"     //The amount of the durability loss when getting hit
 }
 ```
