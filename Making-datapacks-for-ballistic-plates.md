@@ -1,4 +1,3 @@
-# This is an outdated Tutorial! Wait for new one
 # 📦 ZeroContact Custom dataPack Tutorial
 
 本指南介绍如何在 `ZeroContact` 模组/框架中编写和使用数据驱动的装备定义。通过配置 JSON 文件，你可以轻松向游戏添加护甲，插板，头盔等，无需编写 Java 代码。  
