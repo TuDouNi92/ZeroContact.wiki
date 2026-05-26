@@ -11,7 +11,7 @@ Make sure you have set `/experimentalBallistic true` first
   └── packs/
       └── example_pack/
           ├── pack.mcmeta← 数据包元信息/ Your metadata of the pack
-          └── assets/
+          └── data/
               └── zerocontact/  
                   └── ammoDefinitions/
                       └── example_ammo.json ← 物品定义文件（驱动模板）/ammo override
