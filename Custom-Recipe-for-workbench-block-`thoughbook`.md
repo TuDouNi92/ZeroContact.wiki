@@ -6,7 +6,7 @@ Make sure you aim to edit the recipes from `thoughbook` workbench XD
   └── packs/
       └── example_pack/
           ├── pack.mcmeta← 数据包元信息/ Your metadata of the pack
-          └── assets/
+          └── data/
               └── zerocontact/  
                   └── gear_recipes/
                       └── exmaple_override.json ← 笔记本配方定义文件（驱动模板）/ workbench recipe override
