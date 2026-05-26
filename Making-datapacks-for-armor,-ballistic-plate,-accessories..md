@@ -13,7 +13,7 @@ This guide aims to defining ballistic plates in `ZeroContact` using data-driven 
   └── packs/
       └── example_pack/
           ├── pack.mcmeta← 数据包元信息/ Your metadata of the pack
-          └── assets/
+          └── data/
               └── zerocontact/  
                   └── items/
                       └── exmaple_item.json ← 物品定义文件（驱动模板）/plates json file
