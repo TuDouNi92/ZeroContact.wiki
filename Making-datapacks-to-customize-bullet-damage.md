@@ -23,7 +23,7 @@ Make sure you have set `/experimentalBallistic true` first
   //The ammo id for intercept its damage
   "ammo_id": "tacz:762x39",
 
-  //伤害平衡系数，默认值4相对均衡
+  //伤害平衡系数
   //Balance factor for guns using same caliber
   "base_damage_factor": 4,
 
