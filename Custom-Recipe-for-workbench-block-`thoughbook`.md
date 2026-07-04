@@ -5,6 +5,7 @@ Make sure you aim to edit the recipes from `thoughbook` workbench XD
 └── zerocontact/
   └── packs/
       └── example_pack/
+          ├── manifest.json ← Your ZeroContact Pack manifest. It will be mainly used for creating Tabs and translation Keys
           ├── pack.mcmeta← 数据包元信息/ Your metadata of the pack
           └── data/
               └── zerocontact/  
