@@ -16,6 +16,16 @@ Make sure you have set `/experimentalBallistic true` first
                       └── example_ammo.json ← 弹种定义文件（驱动模板）/ammo override
 ```
 
+manifest.json
+
+```
+{
+  "pack_name": "zero_contact", //ZeroContact will create a Tab from this id, here showing is the default pack
+  "author": "TuDouNi92/PotatoCraft92",
+  "version": "1.0.0"
+}
+```
+
 ```
 {
   //The existed TaCZ ammo id to put, If A Gunpack added their own ammo, you can set in with it's id
