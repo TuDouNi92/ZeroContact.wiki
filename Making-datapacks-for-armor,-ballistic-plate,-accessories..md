@@ -2,7 +2,7 @@
 
 本指南介绍如何在 `ZeroContact` 模组/框架中编写和使用数据驱动的装备定义。通过配置 JSON 文件，你可以轻松向游戏添加护甲，插板，头盔等，无需编写 Java 代码。  
 
-This guide aims to defining ballistic plates in `ZeroContact` using data-driven feature. By configuring JSON files, you can easily add armors, helmets, plates without writing any java code.  
+This guide aims to defining protections in `ZeroContact` using data-driven feature. By configuring JSON files, you can easily add armors, helmets, plates without writing any java code.  
 **声明**：**你得将此包作为MC能识别的数据包/资源包, 教程参见[MinecraftWiki](https://minecraft.wiki/w/Resource_pack)**  
 **Claim**:  **you need to make this as the format of Minecraft Resourcepacks/datapacks to name and texturing your items, See [MinecraftWiki](https://minecraft.wiki/w/Resource_pack)**.
 
@@ -12,11 +12,24 @@ This guide aims to defining ballistic plates in `ZeroContact` using data-driven 
 └── zerocontact/
   └── packs/
       └── example_pack/
+          ├── manifest.json ← Your ZeroContact Pack manifest. It will be mainly used for creating Tabs and translation Keys
           ├── pack.mcmeta← 数据包元信息/ Your metadata of the pack
           └── data/
               └── zerocontact/  
                   └── items/
-                      └── exmaple_item.json ← 物品定义文件（驱动模板）/plates json file
+                      └── exmaple_item.json ← 物品定义文件（驱动模板）/Your json file
+
+```
+manifest.json
+
+```
+{
+  "pack_name": "zero_contact", //ZeroContact will create a Tab from this id, here showing is the default pack
+  "author": "TuDouNi92/PotatoCraft92",
+  "version": "1.0.0"
+}
+```
+
 ```
 pack.mcmeta
 ```
