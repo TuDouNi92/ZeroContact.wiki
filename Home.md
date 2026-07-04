@@ -3,3 +3,4 @@ Welcome to the ZeroContact wiki!
 - [Custom backpack/chest rigs](https://github.com/TuDouNi92/ZeroContact/wiki/Create-Backpack,-chest-rig-for-ZeroContact)
 - [Custom cartridge](https://github.com/TuDouNi92/ZeroContact/wiki/Create-cartridges-for-TaCz-Gunpack-Caliber)
 - [Custom Recipe](https://github.com/TuDouNi92/ZeroContact/wiki/Custom-Recipe-for-workbench-block-%60thoughbook%60)
+- [Custom raider loadout](https://github.com/TuDouNi92/ZeroContact/wiki/Command-with-NBT-to-spawn-a-Raider-with-custom-loadout)
