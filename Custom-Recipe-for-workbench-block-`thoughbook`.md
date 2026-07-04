@@ -13,6 +13,16 @@ Make sure you aim to edit the recipes from `thoughbook` workbench XD
                       └── exmaple_override.json ← 笔记本配方定义文件（驱动模板）/ workbench recipe override
 ```
 
+manifest.json
+
+```
+{
+  "pack_name": "zero_contact", //ZeroContact will create a Tab from this id, here showing is the default pack
+  "author": "TuDouNi92/PotatoCraft92",
+  "version": "1.0.0"
+}
+```
+
 ```
 {
   "recipes": [
