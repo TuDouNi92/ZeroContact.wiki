@@ -30,7 +30,6 @@ manifest.json
 }
 ```
 
-```
 pack.mcmeta
 ```
 {
