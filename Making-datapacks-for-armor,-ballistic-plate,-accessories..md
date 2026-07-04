@@ -88,7 +88,7 @@ example_armor.json for accessories.    对于装饰用armor的示例
   "id": "arctic_civil",
   "defense": 0,
   "protection_class":0,
-  "equipment_slot": "UNIFORM_PANTS",    //Available curios slots:  [PLATE_CARRIER, ARMOR, UNIFORM_TOP, UNIFORM_PANTS] Curios饰品栏位可选值[防弹背心（插板），护甲，制服上衣，裤子]
+  "equipment_slot": "UNIFORM_PANTS",    //Available curios slots:  [PLATE_CARRIER, ARMOR, UNIFORM_TOP, UNIFORM_PANTS, ARMBAND] Curios饰品栏位可选值[防弹背心（插板），护甲，制服上衣，裤子]
   "default_durability": 64,    //The durability of this item. 物品耐久度
   "texture": "textures/armor/arctic_uniform.png",    //Resource location of the item.  资源文件路径
   "model": "geo/uniform_arctic.geo.json",    //Resource location of the item, only supports Geockolib format.  模型仅支持Geckolib格式
