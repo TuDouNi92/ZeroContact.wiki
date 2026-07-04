@@ -42,24 +42,20 @@ pack.mcmeta
 example_plate.json
 ```
 {
-    //You have two options,"armor" and "plate".  Armor is used to create body armor, uniforms. When you set it to armor, check the format below this one.
+    //You have two options,"armor" and "plate".  Armor is used to create armor, uniforms. When you set it to armor, check the format below this one.
     //你有两个可选，armor与plate,armor类型用于创建护甲，制服，头盔等，如果设置为armor，格式参见除本例外下方。
     "type":"plate",
 
     //The identifier resource location that will be registered into Minecraft registry.
     //注册进Forge注册表的id    
     "id":"example_plate_1",
-
-    //Put random string, the correct way to add custom localization in your pack is vanilla Resourcepack.
-    //此项随意，请在资源包中定义语言文件
-    "language_name":"Example plate",
     
-    //The Vanilla armor defense only for show.
-    //原版护甲值，有没有无所谓,展示用
+    //The Vanilla armor defense.
+    //原版护甲值.
     "defense":8,
 
-    //The actual bullet damage this item could handle.
-    //实际参与计算的保护值    
+    //The actual bullet damage level this item could handle.
+    //实际参与计算的保护等级   
     "protection_class":22,
 
     //Movement correction of this item, negitive nubmer means lowering the movement speed.
@@ -75,9 +71,13 @@ example_plate.json
             "blunt_multiplier":0.1
         },
 
-    //The amount of the durability loss when getting hit
-    //耐久度扣除值
-    "durability_loss_modifier":"1"     
+    //The factor of the durability loss when getting hit
+    //耐久度扣除系数
+    "durability_loss_modifier":"1",
+
+    "texture": "textures/models/plate/plate_cult_locust.png",   //Plate Item resources 插板的模型材质资源，如果没有自己的资源可以采用这里的内置模型材质。
+    "model": "geo/plate/plate_cult_locust.geo.json",
+    "animation": "",     
 }
 ```
 example_armor.json for accessories.    对于装饰用armor的示例
@@ -87,31 +87,52 @@ example_armor.json for accessories.    对于装饰用armor的示例
   "type":"armor",
   "id": "arctic_civil",
   "defense": 0,
-  "absorb":0,
-  "equipment_slot": "UNIFORM_PANTS",    //Available curios slots:  [PLATE_CARRIER, ARMOR, UNIFORM_TOP, UNIFORM_PANTS] Curios饰品栏位可选值
+  "protection_class":0,
+  "equipment_slot": "UNIFORM_PANTS",    //Available curios slots:  [PLATE_CARRIER, ARMOR, UNIFORM_TOP, UNIFORM_PANTS] Curios饰品栏位可选值[防弹背心（插板），护甲，制服上衣，裤子]
   "default_durability": 64,    //The durability of this item. 物品耐久度
   "texture": "textures/armor/arctic_uniform.png",    //Resource location of the item.  资源文件路径
   "model": "geo/uniform_arctic.geo.json",    //Resource location of the item, only supports Geockolib format.  模型仅支持Geckolib格式
   "animation": ""
 }
 ```
-Another exmaple for practical armor.    对于具有保护能力的armor的示例
+Another exmaple for practical plate-carrier.  创建防弹背心的示例
 ```
 {
   "type":"armor",
-  "id": "exmaple_armor",
-  "defense": 8,
-  "absorb":6,
+  "id": "armor_jpc_v1",
+  "defense": 0,
+  "protection_class":0,
   "equipment_slot": "PLATE_CARRIER",
-  "default_durability": 64,
-  "texture": "textures/armor/avs.png",
-  "model": "geo/example_avs_armor.geo.json",
-  "animation": "",
+  "movement_fix": 0.05,
+  "default_durability": 32,
+  "texture": "textures/models/armorrig/armorrig_jpc_1v_tan.png",
+  "model": "geo/armorrig/armorrig_jpc_1v_tan.geo.json",
+  "hurt_modifier":
+  {
+    "ricochet_multiplier":0.15,
+    "penetrate_multiplier":0.95,
+    "blunt_multiplier":0.25
+  },
+  "durability_loss_modifier":1
+}
+```
+Another example for practical body armor 创建无需插板的护甲的示例
+```
+{
+  "type":"armor",
+  "id": "armor_6b43",
+  "defense": 7,
+  "protection_class":12,
+  "equipment_slot": "ARMOR",
+  "movement_fix": -0.08,
+  "default_durability": 72,
+  "texture": "textures/models/vest/vest_6b43_flora.png",
+  "model": "geo/vest/vest_6b43_flora.geo.json",
   "hurt_modifier":
   {
     "ricochet_multiplier":0.05,
     "penetrate_multiplier":0.7,
-    "blunt_multiplier":0.1
+    "blunt_multiplier":0.05
   },
   "durability_loss_modifier":1
 }
