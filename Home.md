@@ -15,6 +15,8 @@
 > `config/zerocontact/override.toml`.  
 >
 > This prevents the default pack from being reset, as ZeroContact 1.1.3 migrated essential data into a built-in datapack.
+
+- [Please refer to this up to date Overall tutorial](https://github.com/TuDouNi92/ZeroContact/tree/main/docs)
 - [Custom armor/plate/accessories](https://github.com/TuDouNi92/ZeroContact/wiki/Making-datapacks-for-armor,-ballistic-plate,-accessories.)
 - [Custom backpack/chest rigs](https://github.com/TuDouNi92/ZeroContact/wiki/Create-Backpack,-chest-rig-for-ZeroContact)
 - [Custom cartridge](https://github.com/TuDouNi92/ZeroContact/wiki/Create-cartridges-for-TaCz-Gunpack-Caliber)
